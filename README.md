@@ -1,1 +1,3 @@
-# tpiuo
+- Ime: Roko
+- Prezime: Čulin
+- Email: roko.culin@gmail.com
